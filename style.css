@@ -1,0 +1,492 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    outline: none;
+    border: none;
+    font-weight: 100;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.up {
+    width: 100%;
+    min-height: 900px;
+    background: url("picture/minigroup.png");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 200px;
+}
+
+button:hover {
+    background: #000000a6  !important;
+    color: white !important;
+    border: 1px solid black;
+}
+
+button {
+    border: 1px solid transparent;
+    transition: all .5s linear;
+    background: #4985FF;
+    padding: 12px 55px;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 25px;
+}
+
+.up>nav {
+    width: 100%;
+    border-bottom: 1px solid #858585;
+    display: flex;
+    justify-content: center;
+
+    ul {
+        transform: translateX(50%);
+        display: flex;
+        color: white;
+        font-size: 19px;
+
+        li {
+            padding: 30px 22px;
+            cursor: pointer;
+            list-style-type: none;
+            transition: all .5s linear;
+            border-bottom: 1px solid transparent;
+        }
+
+        li:hover {
+            border-bottom: 1px solid white;
+            backdrop-filter: blur(15px);
+        }
+    }
+}
+
+.up>.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: white;
+
+    p {
+        font-size: 19px;
+        color: #ccc;
+    }
+
+    h3 {
+        color: white;
+        font-size: 55px;
+        font-weight: bold;
+    }
+
+    .h3 {
+        transform: translateY(-50%);
+    }
+
+    button {
+        background: dodgerblue;
+        color: white;
+        border-radius: 25px;
+        padding: 11px 35px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+}
+
+.up-info {
+    padding: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    text-align: center;
+
+    h3 {
+        font-weight: bold;
+        font-size: 45px;
+        width: 900px;
+    }
+
+    p {
+        font-size: 25px;
+        width: 900px;
+        color: #444;
+    }
+
+    .panel {
+        width: 1300px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .detal {
+            width: 30%;
+            margin-top: 55px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            .circle {
+                transform: translateY(-50%);
+                border: 4px double dodgerblue;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+                outline: 4px double silver;
+
+                ion-icon {
+                    font-size: 35px;
+                    color: dodgerblue;
+                }
+            }
+
+            .info {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+
+                p {
+                    font-weight: bold;
+                    width: fit-content;
+                    font-size: 23px;
+                    color: black;
+                }
+
+                span {
+                    width: 250px;
+                    font-size: 21px;
+                    text-align: left;
+                    color: #444;
+                }
+            }
+        }
+    }
+}
+
+.standart {
+    background: #F6F6F8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 75px 0px;
+
+    .box {
+        width: 1300px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto 150px;
+        gap: 35px;
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 30px;
+
+            h3 {
+                font-weight: bold;
+                font-size: 40px;
+                width: 400px;
+            }
+
+            p {
+                font-size: 20px;
+                width: 500px;
+                line-height: 35px;
+                color: #444;
+            }
+
+            a {
+                color: dodgerblue;
+                font-size: 23px;
+            }
+        }
+
+
+        img {
+            width: 100%;
+        }
+
+        .random {
+            grid-column: 1 / 3;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .block {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+                justify-content: center;
+                align-items: center;
+
+                ion-icon {
+                    font-size: 30px;
+                    color: dodgerblue;
+                }
+
+                p {
+                    font-size: 35px;
+                    font-weight: 550;
+                }
+
+                span {
+                    font-size: 25px;
+                    color: #444;
+                    grid-column: 1 / 3;
+                }
+            }
+        }
+    }
+}
+
+.color_gamma {
+    background: linear-gradient(#504DC2 50%,
+            white 50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 75px 0px;
+    gap: 75px;
+    align-items: center;
+
+    .info {
+        width: 1300px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        h3 {
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+            width: 500px;
+        }
+    }
+
+    .box {
+        width: 1300px;
+        display: flex;
+        justify-content: space-between;
+        gap: 35px;
+
+        .block {
+            width: 33%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 25px;
+            padding-bottom: 75px;
+            border-bottom: 1px solid gray;
+
+            p {
+                font-weight: bold;
+                font-size: 21px;
+
+                b {
+                    font-weight: 550;
+                    color: dodgerblue;
+                }
+            }
+
+            span {
+                color: #444;
+                font-size: 19px;
+                line-height: 35px;
+            }
+
+            a {
+                color: dodgerblue;
+                font-size: 20px;
+            }
+
+        }
+    }
+}
+
+.project {
+    background: #F6F6F8;
+    padding: 75px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 55px;
+
+    h3 {
+        font-size: 45px;
+        font-weight: bold;
+    }
+
+    .box {
+        width: 1300px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 35px;
+        
+        img {
+            width: 100%;
+        }
+    }
+
+    p {
+        font-size: 21px;
+        width: 800px;
+        text-align: center;
+        line-height: 35px;
+    }
+}
+
+.down_panel {
+    background: url("picture/minigroup.png");
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 35px;
+    padding-top: 75px;
+    color: white;
+
+    h3 {
+        font-size: 50px;
+        font-weight: bold;
+    }
+
+    p {
+        font-size: 19px;
+    }
+
+    .img {
+        height: 650px;
+        background: url("picture/forvideo.png");
+        background-size: 100% 100%;
+        width: 1300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: translateY(15%);
+        
+        button {
+            border: 1px solid white;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            border-radius: 50px;
+            font-size: 25px;
+            background: #000000a6  !important;
+            
+            ion-icon {
+                color: dodgerblue;
+                font-size: 35px;
+            }
+        }
+    }
+}
+
+
+.for_mail {
+    padding: 75px 0px;
+    padding-top: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .box {
+        width: 1400px;
+        border-top: 1px solid gray;
+        padding: 75px 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: baseline;
+        align-items: center;
+        gap: 55px;
+
+        h3 {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        form {
+            display: flex;
+            
+            input {
+                font-size: 23px;
+                border-radius: 50px 0px 0px 50px;
+                box-shadow: 0 0 15px gray;
+                padding: 10px 55px;
+            }
+            
+            button {
+                border-radius: 0px 50px 50px 0px;
+            }
+        }
+
+        span {
+            font-size: 18px;
+        }
+    }
+}
+
+footer {
+    padding: 75px 0px;
+    background: #F6F6F8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .box {
+        width: 1300px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+
+        .block {
+            width: fit-content;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 30px;
+            
+            p {
+                font-weight: bold;
+                font-family: sans-serif;
+                font-size: 25px;
+            }
+
+            span  {
+                font-size: 19px;
+                font-family: sans-serif;
+                color: #444;
+            }
+        }
+    }
+}
+
+
+
+
+
